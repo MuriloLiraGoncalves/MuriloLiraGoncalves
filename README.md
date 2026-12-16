@@ -26,3 +26,9 @@ Meu nome é Murilo Gonçalves, desenvolvedor full-stack com foco no desenvolvime
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+
+## Linguagens mais utilizadas
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MuriloLiraGoncalves&layout=compact&theme=tokyonight&langs_count=8)
+
