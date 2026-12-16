@@ -33,6 +33,10 @@ Meu nome é Murilo Gonçalves, desenvolvedor full-stack com foco no desenvolvime
 
 ## Linguagens mais utilizadas
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MuriloLiraGoncalves&layout=compact&theme=tokyonight&langs_count=8)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MuriloLiraGoncalves&layout=compact&theme=tokyonight&langs_count=8) 
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MuriloLiraGoncalves&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
+
 
 
